@@ -5,7 +5,7 @@
 <img src="https://i.imgur.com/rNQw9FN.jpg" height="540px">
 
 
-**# Membros:**
+# Membros:
 
 ### Fabio Silveira Tanikawa
 * Estudante em Ciência da Computação na Universidade Presbiteriana Mackenzie  
