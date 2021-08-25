@@ -2,7 +2,7 @@
 > ####  Somos uma empresa totalmente brasileira voltada para solucionar problemas domésticos. Seja uma manutenção de eletrodomésticos, problemas com encanamento, reformas. Nós conectamos você a parceiros Bentvee mais proximos de sua região. Com mais de 300 diferentes empresas e 5000 profissionais autônomos a sua disposição, espalhados por todo o Brasil.
 
 
-<img src="https://i.imgur.com/rNQw9FN.jpg" height="50%">
+<img src="https://i.imgur.com/rNQw9FN.jpg" height="50px">
 
 
 **# Membros:**
