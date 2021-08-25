@@ -4,9 +4,20 @@
 # Membros:
 
 ### Fabio Silveira Tanikawa
-* Estudante em Ciencia da Computação na Universidade Presbiteriana Mackenzie  
-* CEO da Bentvee!® e amante de pássaros
-* [ul] Jogador autodenominado invencível profissional 
+* Estudante em Ciência da Computação na Universidade Presbiteriana Mackenzie  
+* CEO da Bentvee!® 
+* Amante eterno de pássaros, Jogador autodenominado invencível de Fogo gratuito e programador sênior de miojo no microondas
+
+### Gabriel Batista Cristiano
+* Estudante em Ciência da Computação na Universidade Presbiteriana Mackenzie 
+* CTO da Bentvee!®
+* Amante eterno de pássaros, desenvolvedor gamer mobile e fãnzin de UI/UX Design
+
+### Júlia Carvalho de Souza Castro
+* Estudante em Ciência da Computação na Universidade Presbiteriana Mackenzie
+* CFO da Bentvee!®
+* Amante eterno de pássaros, 
+
 
 
 
