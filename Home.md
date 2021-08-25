@@ -5,8 +5,8 @@
 
 ### Fabio Silveira Tanikawa
 * Estudante em Ciencia da Computação na Universidade Presbiteriana Mackenzie  
-* CEO registrado da Bentvee!®
-
+* CEO da Bentvee!® e amante de pássaros
+* [ul] Jogador autodenominado invencível profissional 
 
 
 
