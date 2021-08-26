@@ -3,7 +3,7 @@
 
 
 <img src="https://i.imgur.com/rNQw9FN.jpg" height="1080px">
-[[batistagc/Bentvee/Bentvee-logo.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/Bentvee-logo.png]]
 
 # Membros:
 
