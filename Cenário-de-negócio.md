@@ -7,7 +7,6 @@
 * O serviço pode ser concluído ou agendado para uma conclusão futura. 
 
 <br/><br/>
-<br/><br/>
 
 ## Fronteiras do negócio 
 
@@ -16,6 +15,8 @@ As fronteiras do negócio são:
 * O cliente (pessoa física).
 * O sistema (software intermediário).
 * O parceiro (profissional que realizará o serviço, podendo ser pessoa física ou jurídica).
+
+<br/><br/>
 
 ## Atividades do negócio 
 
@@ -34,6 +35,7 @@ As fronteiras do negócio são:
 	- Avalia serviço encaminhado.
 	- solicita agendamento.
 
+<br/><br/>
 
 ## Fluxo das atividades de negócio
 
