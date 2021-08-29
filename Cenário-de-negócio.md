@@ -25,13 +25,13 @@ As fronteiras do negócio são:
 	- Aceita recomendação de profissional.
 	- Aceita agendamento.
 
-#### Sistema BentVee!®:
+#### BentVee!®:
 	- Avalia solicitação.
 	- Recomenda um parceiro próximo.
 	- Realiza o agendamento.
 
 
-#### Parceiro BentVee!®:
+#### Profissional parceiro:
 	- Avalia serviço encaminhado.
 	- solicita agendamento.
 
