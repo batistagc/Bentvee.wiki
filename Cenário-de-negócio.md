@@ -6,6 +6,9 @@
 * Depois que o parceiro é localizado, ele se encaminha até a residência do cliente e realiza o serviço.
 * O serviço pode ser concluído ou agendado para uma conclusão futura. 
 
+<br/><br/>
+<br/><br/>
+
 ## Fronteiras do negócio 
 
 As fronteiras do negócio são:
