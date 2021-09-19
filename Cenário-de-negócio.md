@@ -39,5 +39,5 @@ As fronteiras do negócio são:
 
 ## Fluxo das atividades de negócio
 
-[[https://github.com/batistagc/Bentvee/blob/main/fluxo.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/fluxo-negocio.png]]
  
