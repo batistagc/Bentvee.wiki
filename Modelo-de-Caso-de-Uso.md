@@ -2,45 +2,57 @@
 
 ## Atores
 
+[[https://github.com/batistagc/Bentvee/blob/main/Cliente-PS.png]]
 
-* O cliente realiza um pedido de reparo ao sistema.
-* O sistema localiza um parceiro próximo na região.
-* O Parceiro aceita ou não o pedido.
-* Depois que o parceiro é localizado, ele se encaminha até a residência do cliente e realiza o serviço.
-* O serviço pode ser concluído ou agendado para uma conclusão futura. 
+[[https://github.com/batistagc/Bentvee/blob/main/parceiro-PS.png]]
 
 <br/><br/>
 
-## Fronteiras do negócio 
+## Diagrama: Modelo de caso de uso
 
-As fronteiras do negócio são:
-
-* O cliente (pessoa física).
-* O sistema (software intermediário).
-* O parceiro (profissional que realizará o serviço, podendo ser pessoa física ou jurídica).
+[[https://github.com/batistagc/Bentvee/blob/main/modelo-Uso.png]]
 
 <br/><br/>
 
-## Atividades do negócio 
+## Dicionário de dados
 
-#### Cliente: 
-	- Solicita um serviço.
-	- Aceita recomendação de profissional.
-	- Aceita agendamento.
+### Atores
 
-#### BentVee!®:
-	- Avalia solicitação.
-	- Recomenda um parceiro próximo.
-	- Realiza o agendamento.
+#### Cliente
+Qualquer pessoa, cadastrada na plataforma que necessita de serviço de reparo gerais.
+
+#### Prestador de serviço
+Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma
+
+### Usos
+
+#### Solicita serviço
+Fornece informações como localização e os detalhes do problema por parte do cliente. Localiza o prestador adequado mais próximo.
+
+#### Identifica serviço
+Localiza um serviço realizado e/ou agendado pela plataforma.
+
+#### Cancela serviço
+Interrompe a execução ou solicitação de um atendimento.
+
+#### Realiza pagamento 
+Valor pago pelo cliente à plataforma pelo serviço realizado.
+
+#### Modifica agendamento
+Valor pago pelo cliente à plataforma pelo serviço realizado.
+
+#### Manutenção do agendamento
+Solicitação de alteração ou cancelamento de agendamento realizado na plataforma.
+
+#### Recebe pagamento
+Valor pago ao profissional pelo serviço realizado, descontada a porcentagem da plataforma.
+
+#### Divulga perfil
+Perfil de profissional cadastrado na plataforma.
+
+#### Cancela indicação
+Solicitação de serviço do cliente, indicada ao prestador que opta por não realiza-la.
 
 
-#### Profissional parceiro:
-	- Avalia serviço encaminhado.
-	- solicita agendamento.
 
-<br/><br/>
-
-## Fluxo das atividades de negócio
-
-[[https://github.com/batistagc/Bentvee/blob/main/fluxo-negocio.png]]
  
