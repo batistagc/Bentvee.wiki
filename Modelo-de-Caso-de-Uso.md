@@ -1,6 +1,6 @@
 > #### Abaixo esta definido nosso modelo de caso de uso 
 
-### Atores
+## Atores
 
 
 * O cliente realiza um pedido de reparo ao sistema.
