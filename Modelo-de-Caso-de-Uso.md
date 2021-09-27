@@ -67,6 +67,10 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 [[https://github.com/batistagc/Bentvee/blob/main/localiza-uc.png]]
 
 
+### Fluxo principal
+
+[[https://github.com/batistagc/Bentvee/blob/main/localiza-fluxoP.png]]
+
 
 
  
