@@ -96,7 +96,7 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 
 ### Fluxos alternativos: 
 
-[[https://github.com/batistagc/Bentvee/blob/main/Group%2035%20(1).png]]
+[[https://github.com/batistagc/Bentvee/blob/main/Group%2046.png]]
 
 
 
