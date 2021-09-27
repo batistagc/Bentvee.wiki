@@ -10,7 +10,7 @@
 
 ## Diagrama: Modelo de caso de uso
 
-[[https://github.com/batistagc/Bentvee/blob/main/modelo-Uso.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/diagrama.png]]
 
 <br/><br/>
 
