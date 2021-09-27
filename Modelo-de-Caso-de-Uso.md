@@ -4,7 +4,7 @@
 
 [[https://github.com/batistagc/Bentvee/blob/main/cliente-badge.png]]
 
-[[https://github.com/batistagc/Bentvee/blob/main/parceiro-PS.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/empresa-badge.png]]
 
 <br/><br/>
 
