@@ -6,6 +6,8 @@
 
 [[https://github.com/batistagc/Bentvee/blob/main/empresa-badge.png]]
 
+[[https://github.com/batistagc/Bentvee/blob/main/parceiro-badge.png]]
+
 <br/><br/>
 
 ## Diagrama: Modelo de caso de uso
