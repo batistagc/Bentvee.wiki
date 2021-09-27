@@ -55,6 +55,9 @@ Perfil de profissional cadastrado na plataforma.
 #### Cancela indicação
 Solicitação de serviço do cliente, indicada ao prestador que opta por não realiza-la.
 
+##Regras de negócio
+[[https://github.com/batistagc/Bentvee/blob/main/regras.png]]
+
 ## Especificações de casos de uso
 
 
