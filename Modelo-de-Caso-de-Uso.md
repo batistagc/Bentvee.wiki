@@ -2,7 +2,7 @@
 
 ## Atores
 
-[[https://github.com/batistagc/Bentvee/blob/main/Cliente-PS.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/cliente-badge.png]]
 
 [[https://github.com/batistagc/Bentvee/blob/main/parceiro-PS.png]]
 
