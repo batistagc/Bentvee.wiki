@@ -61,6 +61,11 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 
 ## Especificações de casos de uso
 
+### Caso de Uso: Localiza Prestador 
+
+> Gabriel Batista Cristiano
+
+[[https://github.com/batistagc/Bentvee/blob/main/localiza-uc.png]]
 
 
 
