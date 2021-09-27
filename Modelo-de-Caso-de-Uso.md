@@ -99,6 +99,29 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 [[https://github.com/batistagc/Bentvee/blob/main/Group%2046.png]]
 
 
+### Caso de Uso: Solicita Serviço (Fabio Silveira Tanikawa)
+
+[[https://github.com/batistagc/Bentvee/blob/main/Capturar1.PNG]]
+
+
+[[https://github.com/batistagc/Bentvee/blob/main/Capturar2.PNG]]
+
+
+[[https://github.com/batistagc/Bentvee/blob/main/Capturar3.PNG]]
+
+
+[[https://github.com/batistagc/Bentvee/blob/main/Capturar4.PNG]]
+
+
+[[https://github.com/batistagc/Bentvee/blob/main/Capturar5.PNG]]
+
+
+[[https://github.com/batistagc/Bentvee/blob/main/Capturar6.PNG]]
+
+
+[[https://github.com/batistagc/Bentvee/blob/main/Capturar7.PNG]]
+
+
 
 
  
