@@ -71,6 +71,18 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 
 [[https://github.com/batistagc/Bentvee/blob/main/localiza-fluxoP.png]]
 
+### Fluxo alternativo: Passo 2 - Não há profissionais cadastrados na região.
+
+[[https://github.com/batistagc/Bentvee/blob/main/localiza-fluxoA1.png]]
+
+### Fluxo alternativo: Passo 2 - Não há profissionais disponíveis no momento para realizar o serviço.
+
+[[https://github.com/batistagc/Bentvee/blob/main/localiza-fluxoA2.png]]
+
+### Fluxo alternativo: Passo 5 - Cliente recusa a indicação de profissional indicado.
+
+[[https://github.com/batistagc/Bentvee/blob/main/localiza-fluxoA3.png]]
+
 
 
  
