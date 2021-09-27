@@ -84,5 +84,21 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 [[https://github.com/batistagc/Bentvee/blob/main/localiza-fluxoA3.png]]
 
 
+### Caso de Uso: Processa Pagamento (Julia Carvalho de Souza Castro)
+
+
+[[https://github.com/batistagc/Bentvee/blob/main/Group%2027.png]]
+
+
+### Fluxo principal
+
+[[https://github.com/batistagc/Bentvee/blob/main/Group%2035.png]]
+
+### Fluxos alternativos: 
+
+[[https://github.com/batistagc/Bentvee/blob/main/Group%2035%20(1).png]]
+
+
+
 
  
