@@ -107,9 +107,6 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 [[https://github.com/batistagc/Bentvee/blob/main/Capturar2.PNG]]
 
 
-[[https://github.com/batistagc/Bentvee/blob/main/Capturar3.PNG]]
-
-
 [[https://github.com/batistagc/Bentvee/blob/main/Capturar4.PNG]]
 
 
