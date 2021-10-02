@@ -76,11 +76,11 @@
 
 ### Fluxo alternativo: Passo 2 - Não há profissionais cadastrados na região.
 
-[[]]
+[[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoA1.png]]
 
 ### Fluxo alternativo: Passo 2 - Não há profissionais disponíveis no momento para realizar o serviço.
 
-[[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoA1.png]]
+[[]]
 
 ### Fluxo alternativo: Passo 5 - Cliente recusa a indicação de profissional indicado.
 
