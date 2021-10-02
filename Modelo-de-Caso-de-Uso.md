@@ -21,39 +21,42 @@
 ### Atores
 
 #### Cliente
-Qualquer pessoa, cadastrada na plataforma que necessita de serviço de reparo gerais.
+> Qualquer pessoa, cadastrada na plataforma que necessita de serviço de reparo gerais.
 
 #### Prestador de serviço
-Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma
+> Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma
+
+#### Empresa
+> Empresa Bentvee!
 
 ### Usos
 
 #### Solicita serviço
-Fornece informações como localização e os detalhes do problema por parte do cliente. Localiza o prestador adequado mais próximo.
+> Fornece informações como localização e os detalhes do problema por parte do cliente para localização de prestador mais adequado.
 
-#### Identifica serviço
-Localiza um serviço realizado e/ou agendado pela plataforma.
-
-#### Cancela serviço
-Interrompe a execução ou solicitação de um atendimento.
-
-#### Realiza pagamento 
-Valor pago pelo cliente à plataforma pelo serviço realizado.
+#### Realiza pagamento
+> Pagamento feito por parte do cliente pelo serviço prestado.
 
 #### Modifica agendamento
-Valor pago pelo cliente à plataforma pelo serviço realizado.
+> Solicitação para retorno do profissional para conclusão do serviço, feita pelo cliente.
+
+#### Processa pagamento
+> Validação e divisão das porcentagens do pagamento realizado pelo cliente.
+
+#### Localiza prestador
+> Empresa busca por cadastro de profissional parceiro mais próximo e aderente à solicitação.
+
+#### Realiza reparo
+> Serviço realizado pelo prestador referente a solicitação do cliente.
 
 #### Manutenção do agendamento
-Solicitação de alteração ou cancelamento de agendamento realizado na plataforma.
+> Criação e edição, conforme disponibilidade de agendamentos para retorno e conclusão de serviços.
 
-#### Recebe pagamento
-Valor pago ao profissional pelo serviço realizado, descontada a porcentagem da plataforma.
-
-#### Divulga perfil
-Perfil de profissional cadastrado na plataforma.
+#### Cadastra conta
+> Criação de perfil do prestador na plataforma da empresa.
 
 #### Cancela indicação
-Solicitação de serviço do cliente, indicada ao prestador que opta por não realiza-la.
+> Cancelamento da solicitação de serviço indicada pela empresa.
 
 ## Regras de negócio
 
@@ -113,7 +116,7 @@ Solicitação de serviço do cliente, indicada ao prestador que opta por não re
 
 ### Caso de Uso: Solicita Serviço (Fabio Silveira Tanikawa)
 
-[[https://github.com/batistagc/Bentvee/blob/main/Capturar1.PNG]]
+[[https://github.com/batistagc/Bentvee/blob/main/solicita_uc.png]
 
 
 ### Fluxo principal
