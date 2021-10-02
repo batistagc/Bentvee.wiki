@@ -80,7 +80,7 @@
 
 ### Fluxo alternativo: Passo 2 - Não há profissionais disponíveis no momento para realizar o serviço.
 
-[[]]
+[[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoA3.png]]
 
 ### Fluxo alternativo: Passo 5 - Cliente recusa a indicação de profissional indicado.
 
