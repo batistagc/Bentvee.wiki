@@ -65,3 +65,30 @@
 ## Diagrama de classes
 
 [[https://github.com/batistagc/Bentvee/blob/main/diagrama_classes.png]]
+
+## Dicionário de dados: Diagrama de classes
+
+#### Classe: Cliente
+> Atributos: Email, telefone e senha.
+> Funções: realizar solicitações e pagamentos.
+
+#### Classe: Pagamento
+> Atributos: Valor e situação.
+> Funções: Compensar o serviço realizado pelo prestador.
+
+#### Classe: Parceiro
+> Atributos: CNPJ/CPF, nome e categoria.
+> Funções: Realizar solicitação do cliente.
+
+#### Classe: Solicitação
+> Atributos: Nº de identificação, tipo e localização(CEP).
+> Funções: Comunicar a empresa e ao parceiro sobre a necessidade de realização de um serviço.
+
+#### Classe: Agendamento
+> Atributos: Dia, horário e tipo.
+> Funções: Acertar data de retorno do profissional parceiro para conclusão do serviço.
+
+
+
+
+
