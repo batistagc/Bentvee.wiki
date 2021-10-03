@@ -73,19 +73,19 @@
 > Funções: realizar solicitações e pagamentos.
 
 #### Classe: Pagamento
-> Atributos: Valor e situação.
+> Atributos: Valor e situação. <br>
 > Funções: Compensar o serviço realizado pelo prestador.
 
 #### Classe: Parceiro
-> Atributos: CNPJ/CPF, nome e categoria.
+> Atributos: CNPJ/CPF, nome e categoria. <br>
 > Funções: Realizar solicitação do cliente.
 
 #### Classe: Solicitação
-> Atributos: Nº de identificação, tipo e localização(CEP).
+> Atributos: Nº de identificação, tipo e localização(CEP). <br>
 > Funções: Comunicar a empresa e ao parceiro sobre a necessidade de realização de um serviço.
 
 #### Classe: Agendamento
-> Atributos: Dia, horário e tipo.
+> Atributos: Dia, horário e tipo. <br>
 > Funções: Acertar data de retorno do profissional parceiro para conclusão do serviço.
 
 
