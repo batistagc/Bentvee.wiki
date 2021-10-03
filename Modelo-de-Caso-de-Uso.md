@@ -69,7 +69,7 @@
 ## Dicionário de dados: Diagrama de classes
 
 #### Classe: Cliente
-> Atributos: Email, telefone e senha.
+> Atributos: Email, telefone e senha. <br>
 > Funções: realizar solicitações e pagamentos.
 
 #### Classe: Pagamento
