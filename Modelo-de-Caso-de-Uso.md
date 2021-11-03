@@ -8,11 +8,16 @@
 - Realiza pagamento
 - Modifica agendamento
 
-#### Prestador de serviço
-> Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma
+#### Parceiro Bentvee!
+> Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma.
+- Cadastra o perfil.
+- Realiza reparo.
+- Cancela indicação.
+- Modifica agendamento.
 
 #### Empresa
-> Empresa Bentvee!
+> Funcionário da empresa Bentvee!
+- Avalia perfil.
 
 
 <br/><br/>
