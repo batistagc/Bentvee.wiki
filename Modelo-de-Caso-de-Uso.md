@@ -73,20 +73,21 @@
 > Funções: realizar solicitações e pagamentos.
 
 #### Classe: Pagamento
-> Atributos: Valor e situação. <br>
+> Atributos: Valor e status. <br>
 > Funções: Compensar o serviço realizado pelo prestador.
+> Generalizações: PIX, dinheiro, cartão de crédito e cartão de débito.
 
-#### Classe: Parceiro
-> Atributos: CNPJ/CPF, nome e categoria. <br>
-> Funções: Realizar solicitação do cliente.
+#### Classe: Parceiro Bentvee
+> Atributos: E-mail, CNPJ/CPF, senha, telefone e categoria. <br>
+> Funções: Realizar o serviço solicitado pelo cliente.
 
-#### Classe: Solicitação
-> Atributos: Nº de identificação, tipo e localização(CEP). <br>
-> Funções: Comunicar a empresa e ao parceiro sobre a necessidade de realização de um serviço.
+#### Classe: Serviço
+> Atributos: Nº de identificação, tipo e localização. <br>
+> Funções: Comunicar ao parceiro sobre a necessidade do cliente de realização de um serviço.
 
 #### Classe: Agendamento
-> Atributos: Dia, horário e tipo. <br>
-> Funções: Acertar data de retorno do profissional parceiro para conclusão do serviço.
+> Atributos: Dia, horário, Nº de identificação, localização e tipo. <br>
+> Funções: Combinar data de retorno do profissional parceiro para conclusão do serviço.
 
 
 
