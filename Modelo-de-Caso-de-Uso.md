@@ -6,7 +6,7 @@
 > Qualquer pessoa, cadastrada na plataforma que necessita de serviço de reparo gerais.
 - Solicita serviço
 - Realiza pagamento
-- Modifica agendamento
+- Solicita agendamento
 
 #### Parceiro Bentvee!
 > Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma.
@@ -39,26 +39,24 @@
 #### Realiza pagamento
 > Pagamento feito por parte do cliente pelo serviço prestado.
 
-#### Modifica agendamento
+#### Solicita agendamento
 > Solicitação para retorno do profissional para conclusão do serviço, feita pelo cliente.
 
-#### Processa pagamento
-> Validação e divisão das porcentagens do pagamento realizado pelo cliente.
+#### Avalia perfil
+> Avaliação de cadastros de prestadores por parte de funcionário Bentvee!
 
-#### Localiza prestador
-> Empresa busca por cadastro de profissional parceiro mais próximo e aderente à solicitação.
+#### Cadastra perfil
+> Criação de perfil do prestador na plataforma da empresa.
 
 #### Realiza reparo
 > Serviço realizado pelo prestador referente a solicitação do cliente.
 
-#### Manutenção do agendamento
-> Criação e edição, conforme disponibilidade de agendamentos para retorno e conclusão de serviços.
-
-#### Cadastra conta
-> Criação de perfil do prestador na plataforma da empresa.
-
 #### Cancela indicação
 > Cancelamento da solicitação de serviço indicada pela empresa.
+
+#### Modifica agendamento
+> Criação e edição, conforme disponibilidade de agendamentos para retorno e conclusão de serviços.
+
 
 ## Regras de negócio
 
