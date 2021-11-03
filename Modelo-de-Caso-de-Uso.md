@@ -2,11 +2,18 @@
 
 ## Atores
 
-[[https://github.com/batistagc/Bentvee/blob/main/cliente-badge.png]]
+#### Cliente
+> Qualquer pessoa, cadastrada na plataforma que necessita de serviço de reparo gerais.
+- Solicita serviço
+- Realiza pagamento
+- Modifica agendamento
 
-[[https://github.com/batistagc/Bentvee/blob/main/empresa-badge.png]]
+#### Prestador de serviço
+> Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma
 
-[[https://github.com/batistagc/Bentvee/blob/main/parceiro-badge.png]]
+#### Empresa
+> Empresa Bentvee!
+
 
 <br/><br/>
 
@@ -18,16 +25,6 @@
 
 ## Dicionário de dados
 
-### Atores
-
-#### Cliente
-> Qualquer pessoa, cadastrada na plataforma que necessita de serviço de reparo gerais.
-
-#### Prestador de serviço
-> Profissionais de diferentes áreas relacionadas a reparos domésticos, com CNPJ ativo e cadastrados na plataforma
-
-#### Empresa
-> Empresa Bentvee!
 
 ### Usos
 
