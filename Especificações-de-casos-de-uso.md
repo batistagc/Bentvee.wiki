@@ -1,25 +1,25 @@
 
-### Caso de Uso: Localiza Prestador (Gabriel Batista Cristiano)
+### Caso de Uso: Solicita agendamento (Gabriel Batista Cristiano)
 
 
-[[https://github.com/batistagc/Bentvee/blob/main/localiza-uc.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/agendamento-uc.png]]
 
 
 ### Fluxo principal
 
-[[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoP.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoP.png]]
 
-### Fluxo alternativo: Passo 2 - Não há profissionais cadastrados na região.
+### Fluxo alternativo: Passo 5 - Prestador altera data de agendamento
 
-[[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoA1.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoA1.png]]
 
-### Fluxo alternativo: Passo 2 - Não há profissionais disponíveis no momento para realizar o serviço.
+### Fluxo alternativo: Passo 4 - Prestador não aceita data informada pelo cliente
 
-[[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoA3.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoA2.png]]
 
-### Fluxo alternativo: Passo 5 - Cliente recusa a indicação de profissional indicado.
+### Fluxo alternativo: Não há compatibilidade de horários entre cliente e prestador.
 
-[[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoA2.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoA3.png]]
 
 
 ### Caso de Uso: Realiza Pagamento (Julia Carvalho de Souza Castro)
