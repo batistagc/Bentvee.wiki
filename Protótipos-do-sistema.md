@@ -6,7 +6,7 @@
 
 
 
-### telas prototipo: Realiza Pagamento (Julia Carvalho de Souza Castro)
+### Telas Realiza Pagamento (Julia Carvalho de Souza Castro)
 
 
 [[https://github.com/batistagc/Bentvee/blob/main/Pagamento.png]]
