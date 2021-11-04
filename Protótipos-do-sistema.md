@@ -1,6 +1,5 @@
-# Protótipo 
 
-### Casos de Uso: Solicita Serviço (Fábio Silveira Tanikawa)
+## Casos de Uso: Solicita Serviço (Fábio Silveira Tanikawa)
 
 < Cliente ou Parceiro Bentvee! >
 
@@ -26,10 +25,31 @@
 
 [[https://github.com/batistagc/Bentvee/blob/main/6-fabio.png]]
 
-### Casos de Uso: Realiza Pagamento (Julia Carvalho de Souza Castro)
+## Casos de Uso: Realiza Pagamento (Julia Carvalho de Souza Castro)
 
 
 [[https://github.com/batistagc/Bentvee/blob/main/Pagamento.png]]
 
 
 [[https://github.com/batistagc/Bentvee/blob/main/Pedido%20Concluido.png]]
+
+
+## Caso de uso: Solicita agendamento (Gabriel Batista Cristiano)
+
+[[https://github.com/batistagc/Bentvee/blob/main/tela-de-servico.png]]
+
+<Serviço selecionado>
+
+[[https://github.com/batistagc/Bentvee/blob/main/tela-servico-selecionado.png]]
+
+<Novo Agendamento>
+
+[[https://github.com/batistagc/Bentvee/blob/main/tela-novo-agendamento.png]]
+
+<Notificação de alteração de agendamento>
+
+[[https://github.com/batistagc/Bentvee/blob/main/tela-mensagens.png]]
+
+<Mensagem de alteração selecionada>
+
+[[https://github.com/batistagc/Bentvee/blob/main/tela-mensagem-selecionada.png]]
