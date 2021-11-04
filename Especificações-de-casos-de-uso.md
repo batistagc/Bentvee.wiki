@@ -22,7 +22,7 @@
 [[https://github.com/batistagc/Bentvee/blob/main/localiza_fluxoA2.png]]
 
 
-### Caso de Uso: Processa Pagamento (Julia Carvalho de Souza Castro)
+### Caso de Uso: Realiza Pagamento (Julia Carvalho de Souza Castro)
 
 
 [[https://github.com/batistagc/Bentvee/blob/main/Group%2027.png]]
