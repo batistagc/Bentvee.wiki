@@ -1,12 +1,12 @@
 # Protótipo
 
-### Telas Solicita Serviço (Fábio Silveira)
+###Casos de Uso: Solicita Serviço (Fábio Silveira)
 
 [[https://github.com/batistagc/Bentvee/blob/main/Cliente%20ou%20Parceiro%20Bentvee.png]]
 
 
 
-### Telas Realiza Pagamento (Julia Carvalho de Souza Castro)
+### telas prototipo: Realiza Pagamento (Julia Carvalho de Souza Castro)
 
 
 [[https://github.com/batistagc/Bentvee/blob/main/Pagamento.png]]
