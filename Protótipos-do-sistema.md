@@ -36,20 +36,20 @@
 
 ## Caso de uso: Solicita agendamento (Gabriel Batista Cristiano)
 
-[[https://github.com/batistagc/Bentvee/blob/main/tela-de-servico.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/tela-de-servico.png]] <br>
 
-<Serviço selecionado>
+> Serviço selecionado
 
-[[https://github.com/batistagc/Bentvee/blob/main/tela-servico-selecionado.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/tela-servico-selecionado.png]] <br>
 
-<Novo Agendamento>
+> Novo Agendamento
 
-[[https://github.com/batistagc/Bentvee/blob/main/tela-novo-agendamento.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/tela-novo-agendamento.png]] <br>
 
-<Notificação de alteração de agendamento>
+> Notificação de alteração de agendamento
 
-[[https://github.com/batistagc/Bentvee/blob/main/tela-mensagens.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/tela-mensagens.png]] <br>
 
-<Mensagem de alteração selecionada>
+> Mensagem de alteração selecionada
 
-[[https://github.com/batistagc/Bentvee/blob/main/tela-mensagem-selecionada.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/tela-mensagem-selecionada.png]] <br>
