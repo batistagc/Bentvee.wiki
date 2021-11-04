@@ -6,23 +6,23 @@
 
 [[https://github.com/batistagc/Bentvee/blob/main/Cliente%20ou%20Parceiro%20Bentvee.png]]
 
-<Dados para cadastro>
+< Dados para cadastro >
 
 [[https://github.com/batistagc/Bentvee/blob/main/2-fabio.png]]
 
-<Login>
+< Login >
 
 [[https://github.com/batistagc/Bentvee/blob/main/3-fabio.png]]
 
-<Menu inicial>
+< Menu inicial >
 
 [[https://github.com/batistagc/Bentvee/blob/main/4-fabio.png]]
 
-<Opções de aluguel>
+< Opções de aluguel >
 
 [[https://github.com/batistagc/Bentvee/blob/main/5-fabio.png]]
 
-<Parceiro notificado>
+< Parceiro notificado >
 
 [[https://github.com/batistagc/Bentvee/blob/main/6-fabio.png]]
 
