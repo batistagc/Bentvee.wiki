@@ -24,7 +24,7 @@
 
 ## Diagrama: Modelo de caso de uso
 
-[[https://github.com/batistagc/Bentvee/blob/main/diagrama.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/Diagrama_em_branco_1.png]]
 
 <br/><br/>
 
