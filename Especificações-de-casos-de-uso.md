@@ -2,24 +2,24 @@
 ### Caso de Uso: Solicita agendamento (Gabriel Batista Cristiano)
 
 
-[[https://github.com/batistagc/Bentvee/blob/main/agendamento-uc.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/CasoUso_SolAg_Res.png]]
 
 
 ### Fluxo principal
 
-[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoP.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/CasoUso_SolAg_main.png]]
 
-### Fluxo alternativo: Passo 5 - Prestador altera data de agendamento
+### Fluxo alternativo: Passo 4 - Prestador altera data de agendamento
 
-[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoA1.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/CasoUso_SolAg_Alt1.png]]
 
 ### Fluxo alternativo: Passo 4 - Prestador não aceita data informada pelo cliente
 
-[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoA2.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/CasoUso_SolAg_Alt2.png]]
 
 ### Fluxo alternativo: Não há compatibilidade de horários entre cliente e prestador.
 
-[[https://github.com/batistagc/Bentvee/blob/main/agendamento-fluxoA3.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/CasoUso_SolAg_Alt3.png]]
 
 
 ### Caso de Uso: Realiza Pagamento (Julia Carvalho de Souza Castro)
