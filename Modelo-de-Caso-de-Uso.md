@@ -66,7 +66,7 @@
 
 [[https://github.com/batistagc/Bentvee/blob/main/new_diagrama_classes.png]]
 
-[[https://github.com/batistagc/Bentvee/blob/main/diagrama_seq2.jpg]]
+[[https://github.com/batistagc/Bentvee/blob/main/Diagrama_princ.png]]
 
 ## Dicionário de dados: Diagrama de classes
 
