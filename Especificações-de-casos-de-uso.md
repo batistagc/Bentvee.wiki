@@ -19,7 +19,7 @@
 
 ### Fluxo alternativo: Não há compatibilidade de horários entre cliente e prestador.
 
-[[https://github.com/batistagc/Bentvee/blob/main/CasoUso_SolAg_Alt3.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/CasoUso_SolAg_Alter3.png]]
 
 
 ### Caso de Uso: Realiza Pagamento (Julia Carvalho de Souza Castro)
