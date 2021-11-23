@@ -7,6 +7,7 @@
 ## by Gabriel Batista
 ### Caso de uso: Solicita Agendamento
 [[https://github.com/batistagc/Bentvee/blob/main/diagram_SolAg.jpg]]
+[[https://github.com/batistagc/Bentvee/blob/main/Diagram_solAg_full.png]]
 
 ## by Julia Carvalho
 ### Caso de uso: Realiza Pagamento
