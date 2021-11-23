@@ -2,6 +2,7 @@
 ## by Fabio Tanikawa
 ### Caso de uso: Solicita Serviço
 [[https://github.com/batistagc/Bentvee/blob/main/sd%20Realiza%20Pedido.png]]
+[[https://github.com/thaygsilva/Cratay/wiki/Cratay-Project]]
 
 ## by Gabriel Batista
 ### Caso de uso: Solicita Agendamento
