@@ -11,5 +11,6 @@
 
 ## by Julia Carvalho
 ### Caso de uso: Realiza Pagamento
-[[https://github.com/batistagc/Bentvee/blob/main/diagramapagamentyo%20aaaaa.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/Diagramacertoaaaaa.png]]
+[[https://github.com/batistagc/Bentvee/blob/main/DiagramaRealizapagamentoCompleto.png]]
 
